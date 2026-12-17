@@ -16,3 +16,4 @@ Website estático responsivo com HTML, CSS e JavaScript puro.
 ## Personalização
 Os textos e projetos podem ser editados diretamente no `index.html` e no objeto `translations` de `script.js`.
 Os estados dos projetos foram descritos como "Em desenvolvimento" ou "Conceito" para não sugerir que estejam concluídos.
+"# Portifolio" 
